@@ -1,0 +1,90 @@
+{
+  "name": "@boy-offi9-inc/playfold-unfurl",
+  "version": "1.0.0",
+  "description": "zero-dependency link-preview toolkit: Open Graph/Twitter/oEmbed tags, an oEmbed endpoint handler, and a crawler checker",
+  "keywords": [
+    "opengraph",
+    "oembed",
+    "link-preview",
+    "unfurl",
+    "meta-tags",
+    "twitter",
+    "crawler",
+    "ssrf",
+    "url checker",
+    "zero-dependency",
+    "edge runtime"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./meta": {
+      "import": {
+        "types": "./dist/meta.d.ts",
+        "default": "./dist/meta.js"
+      },
+      "require": {
+        "types": "./dist/meta.d.cts",
+        "default": "./dist/meta.cjs"
+      }
+    },
+    "./check": {
+      "import": {
+        "types": "./dist/check.d.ts",
+        "default": "./dist/check.js"
+      },
+      "require": {
+        "types": "./dist/check.d.cts",
+        "default": "./dist/check.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boy-offi9-inc/playfold-unfurl.git"
+  },
+  "homepage": "https://github.com/boy-offi9-inc/playfold-unfurl#readme",
+  "bugs": {
+    "url": "https://github.com/boy-offi9-inc/playfold-unfurl/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
