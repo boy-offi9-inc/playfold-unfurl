@@ -1,6 +1,6 @@
 {
   "name": "@boy-offi9-inc/playfold-unfurl",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "zero-dependency link-preview toolkit: Open Graph/Twitter/oEmbed tags, an oEmbed endpoint handler, and a crawler checker",
   "keywords": [
     "opengraph",
